@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+.env
+secrets.h
+*.bin
+*.elf
+*.log
